@@ -31,5 +31,7 @@ https://magi82.github.io/ios-regist-cocoapods/ 보면서 진행함.
 Analyzed 1 podspec.
 ```
 
-버전업 할 때는 podspecs 의 버전을 변경하고 push, github에서 release tag, 
-CocoaPods에 trunk push `pod trunk push SHSideMenu`
+## 버전 변경
+1. podspecs 의 버전을 변경하고 push
+2. github에서 release tag 붙이기
+3. CocoaPods에 trunk push `pod trunk push SHSideMenu`
